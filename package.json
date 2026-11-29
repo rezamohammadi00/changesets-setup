@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "changeset": "changeset",
     "version": "changeset version",
-    "release": "changeset release"
+    "publish": "changeset publish && git push --follow-tags"
   },
   "dependencies": {
     "vue": "^3.5.42"
