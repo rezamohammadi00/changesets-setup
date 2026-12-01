@@ -1,5 +1,11 @@
 # changesets-setup
 
+## 1.2.0
+
+### Minor Changes
+
+- edit the doc
+
 ## 1.1.0
 
 ### Minor Changes
